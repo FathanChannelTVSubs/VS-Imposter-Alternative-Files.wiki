@@ -12,6 +12,8 @@ Scripts:
 
 [For Play Dialogues](https://www.mediafire.com/file/wcnt8f69ikmpbre/script.lua/file)
 
+[For Cutscenes Play](https://www.mediafire.com/file/eibs97wpcf26b2f/script.lua/file)
+
 Assets:
 
 [For Bullet Note Assets](https://www.mediafire.com/file/jtgdcmjo3u9ftqd/BulletNoteAssets.zip/file)
@@ -49,3 +51,11 @@ Read Down!
 2. Move The Script To PsychEngine/mods/data/AnySongButHas.txtFile
 3. Play Any Song That You Put The Script
 4. Enjoy The Story
+
+- How To Use Cutscene Script?
+1. Click That Link To Download It
+2. Put Your Cutscene In PsychEngine/mods/videos
+3. Go To Readme.txt And Read The Rules
+4. Move The Script On PsychEngine/mods/data/AnySongYouWant
+5. Go To Story Mode And Play Song That You Play
+6. Enjoy Your Film
